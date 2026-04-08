@@ -1,0 +1,9 @@
+{
+    "name": "5G to 4G Monitor",
+    "short_name": "NetMonitor",
+    "description": "Get notified when switching from 5G to 4G",
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#667eea",
+    "background_color": "#ffffff"
+}
